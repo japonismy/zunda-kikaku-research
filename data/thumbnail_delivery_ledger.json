@@ -1,5 +1,5 @@
 {
-  "reserved_download_bytes": 101711872,
+  "reserved_download_bytes": 105906176,
   "attempts": [
     {
       "at": "2026-11-02T18:42:56+09:00",
@@ -679,6 +679,34 @@
       "reserved_bytes": 1048576,
       "status": "verified",
       "bytes": 260370
+    },
+    {
+      "at": "2026-11-30T09:52:33+09:00",
+      "video_id": "Uuwo2ZAsO64",
+      "reserved_bytes": 1048576,
+      "status": "verified",
+      "bytes": 233217
+    },
+    {
+      "at": "2026-11-30T09:52:36+09:00",
+      "video_id": "jkcPm2tBZKQ",
+      "reserved_bytes": 1048576,
+      "status": "verified",
+      "bytes": 289479
+    },
+    {
+      "at": "2026-11-30T09:52:37+09:00",
+      "video_id": "leYRqjSLz0E",
+      "reserved_bytes": 1048576,
+      "status": "verified",
+      "bytes": 336867
+    },
+    {
+      "at": "2026-11-30T09:52:38+09:00",
+      "video_id": "rOIQ2yvi4DI",
+      "reserved_bytes": 1048576,
+      "status": "verified",
+      "bytes": 318219
     }
   ]
 }
